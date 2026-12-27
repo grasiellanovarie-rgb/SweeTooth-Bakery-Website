@@ -102,7 +102,7 @@ header .icons a:hover{
   color:#d1b89a;
 }
 
-header #toogler{
+header #toggler{
   display: none;
 }
 
@@ -624,6 +624,43 @@ header .fa-bars{
     object-fit: contain;
 }
 
+/* List Info Produk */
+.info-lists {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem 4rem;
+  margin-top: 2rem;
+}
+
+.info-lists h3 {
+  color: var(--caramel);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.info-lists ul,
+.info-lists ol {
+  padding-left: 2.4rem;
+}
+
+.info-lists li {
+  font-size: 1.4rem;
+  line-height: 1.9;
+  color: #3b2a20;
+  padding-left: .4rem;
+}
+
+.info-lists li::marker {
+  color: var(--caramel);
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .info-lists {
+    grid-template-columns: 1fr;
+  }
+}
+
 /*media queries*/
 @media (max-width: 991px) {
   
@@ -646,7 +683,7 @@ section{
 @media (max-width: 768px){
 
   header .fa-bars{
-    display:none;
+    display:inline-block;
     font-size: 2.5rem;
     cursor: pointer;
     color:#785e4a;
