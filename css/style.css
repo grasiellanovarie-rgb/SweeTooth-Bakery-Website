@@ -628,8 +628,8 @@ header .fa-bars{
 .info-lists ul,
 .info-lists ol {
   list-style-position: inside;
+  padding-left: 0;
 }
-
 /*media queries*/
 @media (max-width: 991px) {
   
