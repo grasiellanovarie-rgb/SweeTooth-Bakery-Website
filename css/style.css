@@ -633,14 +633,15 @@ header .fa-bars{
 }
 
 .info-lists h3 {
-  color: var(--caramel);
+  color: #785e4a;
   font-size: 1.8rem;
   margin-bottom: 1rem;
 }
 
 .info-lists ul,
 .info-lists ol {
-  padding-left: 2.4rem;
+  margin: 0;
+  padding-left: 2.2rem;
 }
 
 .info-lists li {
@@ -651,7 +652,7 @@ header .fa-bars{
 }
 
 .info-lists li::marker {
-  color: var(--caramel);
+  color: #785e4a;
   font-weight: bold;
 }
 
