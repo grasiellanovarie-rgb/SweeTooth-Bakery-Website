@@ -625,35 +625,9 @@ header .fa-bars{
 }
 
 /* List Info Produk */
-.info-lists {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
-.info-lists h3 {
-  color: var(--caramel);
-  margin-bottom: .6rem;
-}
-
 .info-lists ul,
 .info-lists ol {
-  padding-left: 2.2rem;
-}
-
-.info-lists li {
-  line-height: 1.6;
-}
-
-.info-lists li::marker {
-  color: var(--caramel);
-  font-weight: bold;
-}
-
-@media (max-width: 600px) {
-  .info-lists {
-    grid-template-columns: 1fr;
-  }
+  list-style-position: inside;
 }
 
 /*media queries*/
